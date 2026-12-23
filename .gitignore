@@ -1,0 +1,7 @@
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+wall+following+robot+navigation+data/
+*.dot
+/tree3.png
+/final_tree.png
